@@ -89,7 +89,11 @@ function M.new(options)
         if functions then assert(functions.game==c.game and functions.exe==c.exe,'Support native process changed');return end
         ffi=require('ffi');local f={game=c.game,exe=c.exe}
         for name,spec in pairs(SPECS)do local base=(name=='present'or name=='fetch')and c.exe or c.game
-            f[name]=assert(io.native(base+spec[1],spec[2],spec[3],'SUPPORT_'..name:upper()))end
+            -- 27243501.7: drop runs only when a support item already holds the slot, and its page (game+0xa13000)
+            -- stays encrypted on a fresh 8.0.1 ship until the game drops something; it is bound on first use.
+            if name~='drop' then f[name]=assert(io.native(base+spec[1],spec[2],spec[3],'SUPPORT_'..name:upper()))end end
+        f.bind_drop=function()if not f.drop then local spec=SPECS.drop
+            f.drop=assert(io.native(c.game+spec[1],spec[2],spec[3],'SUPPORT_DROP'))end;return f.drop end
         local nextids={type=ffi.new('uint64_t[1]'),name=ffi.new('uint64_t[1]'),canonical=ffi.new('uint64_t[1]')}
         ffi.copy(nextids.type,bytes(UNIT),8);functions,ids=f,nextids
     end
@@ -331,8 +335,9 @@ function M.new(options)
                 assert(not item.drop_attempted,'Native support drop result unknown; no replay')
                 manager,data=inventory(c)
                 assert(word(data,offsets[item.slot])==item.entity,'Replaced support left its owned slot')
+                local drop=functions.bind_drop()  -- before the attempt mark: an unreadable page waits, never 'result unknown'
                 seal(c,view);item.drop_attempted=true
-                functions.drop(ffi.cast('void *',manager),0,c.avatar,item.slot)
+                drop(ffi.cast('void *',manager),0,c.avatar,item.slot)
                 item.drop_returned=true
             end
             manager,data=inventory(c)

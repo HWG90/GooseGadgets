@@ -2,13 +2,14 @@
 
 The 0.1.17 Experimental Armory terminal for Helldivers 2 Update 8.0.1 (Steam build 27243501), for Live Lua Loader (LuaJIT build) on Linux/Proton. It follows [terminal-26251122](../terminal-26251122/README.md): same design and same features, plus the 8.0.0 and 8.0.1 ports and the fixes below.
 
-Package: `goose_bridge_combat/`, version `0.1.17-experimental-27243501.5`, LLL only. Source: HWG90/linux-hd2 `indev/bridge-combat-27243501` at b8e1d59e. `goose_bridge_combat-RECEIPT.json` lists every file's hash.
+Package: `goose_bridge_combat/`, version `0.1.17-experimental-27243501.7`, LLL only. Source: HWG90/linux-hd2 `indev/bridge-combat-27243501` at 02366006. `goose_bridge_combat-RECEIPT.json` lists every file's hash.
 
 ## What changed since 26251122.12
 
 - **No build lock.** The package no longer refuses a game build by its PE stamp. Every address is proven by its bytes when the package starts, and the stamps show up only in the log. After a small game update it carries on. After a bigger one, the feature whose code it can't prove stays off and the log names it.
 - **No code warm-up.** On 26251122 the mod called one `ret` per encrypted page to make the game decrypt it. From 27243501.1 it never runs game code to warm a page. It reads each page it needs, one per frame, and waits until the game itself has run it. The weapon menu waits for its pages without blocking the bridge animation (`.3`).
 - **First weapon key on a fresh ship (`.5`).** If the diver is still unarmed when combat turns on, slot 1 is drawn, so the first weapon key isn't lost before the game's own draw. A slot you picked is kept. Test `tools/first_draw_fixture.lua`.
+- **Support weapons from the terminal on a fresh ship (`.6`, `.7`).** A support weapon picked at the terminal arrives in your hands again. The weapon menu no longer holds back the delivery while its game code is still cold, and the drop step binds only when it is first used.
 - **Clearer waits (`.2`, `.4`).** The log names the key or lease state that holds the animation start, and a refusal names its address.
 - Ported through 26568081 and 26926980 (8.0.0) on the way. Neither got a standalone release.
 

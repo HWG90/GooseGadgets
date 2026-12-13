@@ -455,6 +455,10 @@ function M.new(options)
             end
         end
     end
+    -- 27243501.6: the hold-Reload weapon menu runs on game pages a fresh ship has not run yet. A menu refused
+    -- before it took anything reads clean and keeps retrying (weapon_menu_step), so it no longer holds back
+    -- 'Combat ready' and the latch that support deliveries wait for. Owned or pending cleanup still blocks.
+    local function weapon_menu_ok()return not weapon_menu_reason or weapon_menu:is_clean()end
     -- Publish lifecycle changes through the retained station UI, not a timer.
     local function publish_progress()
         if self.enabled and self.latched and self.combat_phase=='ready' then return end
@@ -463,7 +467,7 @@ function M.new(options)
             phase=(base.active or not animation:is_clean())and 'stopping' or 'off'
             message=phase=='stopping' and 'Returning to ship mode...' or nil
         elseif self.latched or base.active and not base.active.restoring and animation:is_ready()
-            and ui_assets_ready and fx_assets_ready and not weapon_menu_reason and not visibility_reason then
+            and ui_assets_ready and fx_assets_ready and weapon_menu_ok() and not visibility_reason then
             phase,message='ready','Combat ready.'
         else
             phase='loading'
@@ -672,7 +676,7 @@ function M.new(options)
             local done,why=visibility_step(hide)
             if done==true and one_shot and base.active and not base.active.restoring
                 and type(animation.is_ready)=='function'and animation:is_ready()
-                and ui_assets_ready and fx_assets_ready and not weapon_menu_reason then
+                and ui_assets_ready and fx_assets_ready and weapon_menu_ok() then
                 self.latched=true
             end
             return done,why

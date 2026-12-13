@@ -36,7 +36,7 @@ A correctly sized cabinet collision box and normal weapon holstering during emot
 
 ## Steam build 27243501 (Update 8.0.1)
 
-[terminal-27243501](terminal-27243501/README.md) is the same 0.1.17 design for Update 8.0.1. The LLL package `0.1.17-experimental-27243501.5` is [the 27243501 download](https://github.com/HWG90/GooseGadgets/releases/tag/bridge-combat-0.1.17-27243501.5-20261213), and it is in that tree with its receipt, fixtures and evidence. It has no build lock: it proves every address by its bytes and never runs game code to warm a page. It also draws slot 1 when combat turns on while the diver is still unarmed. LLL only (LuaJIT build), checked in game on Linux under Proton. It is also part of [Super LiberTEA LE](https://github.com/HWG90/Super-LiberTEA-LE); use one copy, not both.
+[terminal-27243501](terminal-27243501/README.md) is the same 0.1.17 design for Update 8.0.1. The LLL package `0.1.17-experimental-27243501.7` is [the 27243501 download](https://github.com/HWG90/GooseGadgets/releases/tag/bridge-combat-0.1.17-27243501.7-20261213), and it is in that tree with its receipt, fixtures and evidence. It has no build lock: it proves every address by its bytes and never runs game code to warm a page. It also draws slot 1 when combat turns on while the diver is still unarmed, and support weapons picked at the terminal arrive on a fresh ship. LLL only (LuaJIT build), checked in game on Linux under Proton. It is also part of [Super LiberTEA LE](https://github.com/HWG90/Super-LiberTEA-LE); use one copy, not both.
 
 ## Steam build 26251122 (7.2.0 and later)
 
