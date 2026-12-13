@@ -1,0 +1,6 @@
+{
+ "tests-ported/compat/lll-0.1.14/tests/ammo_assets_fixture.lua literal": 1,
+ "tests-ported/compat/lll-0.1.14/tests/support_weapons_fixture.lua literal": 1,
+ "tests-ported/compat/lll-0.1.14/tests/ui_package_fixture.lua literal": 2,
+ "tests-ported/compat/lll-0.1.14/tests/ui_package_fixture.lua witness": 2
+}

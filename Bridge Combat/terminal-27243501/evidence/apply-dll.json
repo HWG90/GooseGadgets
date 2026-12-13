@@ -1,0 +1,12 @@
+{
+ "literals": 105,
+ "witness uses": 18,
+ "edits": 31,
+ "kept": 198,
+ "open": 1,
+ "failed": 0,
+ "files": 1,
+ "open_entries": [
+  "native/weapon_menu.cpp:392 'f.unit+8' -> None: Engine Unit object +8 = its own reference. Not confirmed offline: no exe instruction was paired for it. The registry walk next to it (and eax,0x3fffff; cmp eax,"
+ ]
+}

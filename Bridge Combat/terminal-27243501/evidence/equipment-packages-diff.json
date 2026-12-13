@@ -1,0 +1,12 @@
+{
+ "generator": "equipment packages 316 of 486 ; magazine units covered 89 of 90 ['assaultrifle_standard_magazine_fastreload']",
+ "old": 317,
+ "new": 316,
+ "removed": [
+  "1d7063b43d82eb6b",
+  "c630d7c0ea6ceaca"
+ ],
+ "added": [
+  "18a7a617a0e5bc7f"
+ ]
+}

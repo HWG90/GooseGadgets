@@ -1,0 +1,3501 @@
+{
+ "witnesses": [
+  {
+   "file": "goose_bridge_combat/src/ammo_console.lua",
+   "start": 5995,
+   "end": 6043,
+   "form": "hex",
+   "hx": "4883ec483b157e1161024c8b15b72c4b020f297424200f28",
+   "module": "game",
+   "old": "0xa11ea0",
+   "state": "predicted (uncaptured, +0x0)",
+   "how": "uncaptured page near",
+   "new": "0xa11ea0",
+   "new_hx": "4883ec483b157e1161024c8b15b72c4b020f297424200f28"
+  },
+  {
+   "file": "goose_bridge_combat/src/animation_clips.lua",
+   "start": 461,
+   "end": 509,
+   "form": "hex",
+   "hx": "4053574883ec384c8bd9498bf84881c1e80200004c8bd2e8",
+   "module": "exe",
+   "old": "0x635890",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/animation_clips.lua",
+   "start": 605,
+   "end": 653,
+   "form": "hex",
+   "hx": "48895c241848896c242056415441564881ecb0000000448b",
+   "module": "exe",
+   "old": "0x636e40",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/animation_clips.lua",
+   "start": 775,
+   "end": 823,
+   "form": "hex",
+   "hx": "4585c00f84090200005541564883ec3848895c24504c8bf2",
+   "module": "exe",
+   "old": "0x63abd0",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/animation_clips.lua",
+   "start": 906,
+   "end": 954,
+   "form": "hex",
+   "hx": "48895424105556415441564157488dac24e0feffff4881ec",
+   "module": "exe",
+   "old": "0x637ae0",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/animation_io.lua",
+   "start": 1867,
+   "end": 1915,
+   "form": "hex",
+   "hx": "4885c97471488b055c4b9a02448bc14c8b90f88ef70048b8",
+   "module": "game",
+   "old": "0x522910",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x522910",
+   "new_hx": "4885c97471488b055c4b9a02448bc14c8b90f88ef70048b8"
+  },
+  {
+   "file": "goose_bridge_combat/src/animation_io.lua",
+   "start": 1946,
+   "end": 1994,
+   "form": "hex",
+   "hx": "4883ec284c8bd14885c9750733c04883c428c38b41083b05",
+   "module": "game",
+   "old": "0x522dd0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x522dd0",
+   "new_hx": "4883ec284c8bd14885c9750733c04883c428c38b41083b05"
+  },
+  {
+   "file": "goose_bridge_combat/src/animation_io.lua",
+   "start": 2028,
+   "end": 2076,
+   "form": "hex",
+   "hx": "48895c240848896c2410488974241848897c242041564883",
+   "module": "game",
+   "old": "0xa2bc40",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xa2bc40",
+   "new_hx": "48895c240848896c2410488974241848897c242041564883"
+  },
+  {
+   "file": "goose_bridge_combat/src/animation_io.lua",
+   "start": 2105,
+   "end": 2153,
+   "form": "hex",
+   "hx": "48896c2410488974241848897c242041564883ec20498bf0",
+   "module": "game",
+   "old": "0x5229a0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x5229a0",
+   "new_hx": "48896c2410488974241848897c242041564883ec20498bf0"
+  },
+  {
+   "file": "goose_bridge_combat/src/animation_io.lua",
+   "start": 2180,
+   "end": 2228,
+   "form": "hex",
+   "hx": "40564881ec00010000488b05b01515024833c448898424e0",
+   "module": "game",
+   "old": "0x522a50",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x522a50",
+   "new_hx": "40564881ec00010000488b05b01515024833c448898424e0"
+  },
+  {
+   "file": "goose_bridge_combat/src/animation_io.lua",
+   "start": 2259,
+   "end": 2307,
+   "form": "hex",
+   "hx": "48895c2408488b057c3a980233d24533c04c8bd9488b9858",
+   "module": "game",
+   "old": "0x5439f0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x5439f0",
+   "new_hx": "48895c2408488b057c3a980233d24533c04c8bd9488b9858"
+  },
+  {
+   "file": "goose_bridge_combat/src/animation_io.lua",
+   "start": 2337,
+   "end": 2385,
+   "form": "hex",
+   "hx": "48895c240848896c24104889742418574883ec208b5a0449",
+   "module": "game",
+   "old": "0x543a70",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x543a70",
+   "new_hx": "48895c240848896c24104889742418574883ec208b5a0449"
+  },
+  {
+   "file": "goose_bridge_combat/src/animation_packages.lua",
+   "start": 519,
+   "end": 567,
+   "form": "hex",
+   "hx": "4585c00f8475010000415641574883ec3848895c24504c8b",
+   "module": "game",
+   "old": "0x1316d80",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1316d70",
+   "new_hx": "4585c00f8475010000415641574883ec3848895c24504c8b"
+  },
+  {
+   "file": "goose_bridge_combat/src/animation_packages.lua",
+   "start": 599,
+   "end": 647,
+   "form": "hex",
+   "hx": "4585c00f8460010000415641574883ec3848895c24504c8b",
+   "module": "game",
+   "old": "0x1316f10",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1316f00",
+   "new_hx": "4585c00f8460010000415641574883ec3848895c24504c8b"
+  },
+  {
+   "file": "goose_bridge_combat/src/backend.lua",
+   "start": 867,
+   "end": 915,
+   "form": "hex",
+   "hx": "48895c2408574883ec20488b1a488bfa4c8b89d00f00004c",
+   "module": "game",
+   "old": "0xb14ce0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xb14ce0",
+   "new_hx": "48895c2408574883ec20488b1a488bfa4c8b89d00f00004c"
+  },
+  {
+   "file": "goose_bridge_combat/src/backend.lua",
+   "start": 986,
+   "end": 1034,
+   "form": "hex",
+   "hx": "48895c2418574883ec20488bb9c00f00004c8bc94c8b5a10",
+   "module": "game",
+   "old": "0xb14df0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xb14df0",
+   "new_hx": "48895c2418574883ec20488bb9c00f00004c8bc94c8b5a10"
+  },
+  {
+   "file": "goose_bridge_combat/src/backend.lua",
+   "start": 1112,
+   "end": 1160,
+   "form": "hex",
+   "hx": "405355574883ec203b150a327a02418bf88bda488be90f84",
+   "module": "game",
+   "old": "0x87fe10",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x87fe10",
+   "new_hx": "405355574883ec203b150a327a02418bf88bda488be90f84"
+  },
+  {
+   "file": "goose_bridge_combat/src/backend.lua",
+   "start": 1231,
+   "end": 1279,
+   "form": "hex",
+   "hx": "48895c240848896c24104889742418574883ec204c8bd94c",
+   "module": "game",
+   "old": "0x1316250",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1316240",
+   "new_hx": "48895c240848896c24104889742418574883ec204c8bd94c"
+  },
+  {
+   "file": "goose_bridge_combat/src/backend.lua",
+   "start": 1363,
+   "end": 1411,
+   "form": "hex",
+   "hx": "48895c240848896c2410488974241848897c242041544156",
+   "module": "game",
+   "old": "0x1315c80",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1315c70",
+   "new_hx": "48895c240848896c2410488974241848897c242041544156"
+  },
+  {
+   "file": "goose_bridge_combat/src/backend.lua",
+   "start": 1480,
+   "end": 1528,
+   "form": "hex",
+   "hx": "48896c2418564883ec204c8bd94c8bca488bcae848322aff",
+   "module": "game",
+   "old": "0x1315de0",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1315dd0",
+   "new_hx": "48896c2418564883ec204c8bd94c8bca488bcae858322aff"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 259,
+   "end": 275,
+   "form": "hex",
+   "hx": "c340adc34885c974",
+   "module": "game",
+   "old": "0x52200c",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x52200c",
+   "new_hx": "c340adc34885c974"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 300,
+   "end": 316,
+   "form": "hex",
+   "hx": "c341adc3ffffff48",
+   "module": "game",
+   "old": "0x5430c0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x5430c0",
+   "new_hx": "c341adc3ffffff48"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 341,
+   "end": 357,
+   "form": "hex",
+   "hx": "c3418d40ffc34883",
+   "module": "game",
+   "old": "0x78fa55",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x78fa55",
+   "new_hx": "c3418d40ffc34883"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 382,
+   "end": 398,
+   "form": "hex",
+   "hx": "c3adc3eb0f48895c",
+   "module": "game",
+   "old": "0x7ce493",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x7ce493",
+   "new_hx": "c3adc3eb0f48895c"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 423,
+   "end": 439,
+   "form": "hex",
+   "hx": "c33bca7591418b49",
+   "module": "game",
+   "old": "0x87f04c",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x87f04c",
+   "new_hx": "c33bca7591418b49"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 464,
+   "end": 480,
+   "form": "hex",
+   "hx": "c348adc390000000",
+   "module": "game",
+   "old": "0x884084",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x884084",
+   "new_hx": "c348adc390000000"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 505,
+   "end": 521,
+   "form": "hex",
+   "hx": "c3488b7424385749",
+   "module": "game",
+   "old": "0x9132e2",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x9132e2",
+   "new_hx": "c3488b7424385749"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 546,
+   "end": 562,
+   "form": "hex",
+   "hx": "c34883ec383bfa40",
+   "module": "game",
+   "old": "0x9d4ae9",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x9d4ae9",
+   "new_hx": "c34883ec383bfa40"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 587,
+   "end": 603,
+   "form": "hex",
+   "hx": "c3669092f5a00097",
+   "module": "game",
+   "old": "0xa0fbd5",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xa0fbd5",
+   "new_hx": "c3669092f5a00097"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 628,
+   "end": 644,
+   "form": "hex",
+   "hx": "c349adc333c94863",
+   "module": "game",
+   "old": "0xa113c6",
+   "state": "predicted (uncaptured, +0x0)",
+   "how": "uncaptured page near",
+   "new": "0xa113c6",
+   "new_hx": "c349adc333c94863"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 669,
+   "end": 685,
+   "form": "hex",
+   "hx": "c340574883ec208b",
+   "module": "game",
+   "old": "0xa121af",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xa121af",
+   "new_hx": "c340574883ec208b"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 710,
+   "end": 726,
+   "form": "hex",
+   "hx": "c33bc70f85eefcff",
+   "module": "game",
+   "old": "0xa1322e",
+   "state": "predicted (uncaptured, +0x0)",
+   "how": "uncaptured page near",
+   "new": "0xa1322e",
+   "new_hx": "c33bc70f85eefcff"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 751,
+   "end": 767,
+   "form": "hex",
+   "hx": "c3adc3c39048895c",
+   "module": "game",
+   "old": "0xa2b0ab",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xa2b0ab",
+   "new_hx": "c3adc3c39048895c"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 792,
+   "end": 808,
+   "form": "hex",
+   "hx": "c36690fd31ac0006",
+   "module": "game",
+   "old": "0xac328d",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xac328d",
+   "new_hx": "c36690fd31ac0006"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 833,
+   "end": 849,
+   "form": "hex",
+   "hx": "c34883ec28ba0100",
+   "module": "game",
+   "old": "0xb14992",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xb14992",
+   "new_hx": "c34883ec28ba0100"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 874,
+   "end": 890,
+   "form": "hex",
+   "hx": "c3908d77b2009d77",
+   "module": "game",
+   "old": "0xb27a8a",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xb27a8a",
+   "new_hx": "c3908d77b2009d77"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 915,
+   "end": 931,
+   "form": "hex",
+   "hx": "c341554883ec208b",
+   "module": "game",
+   "old": "0xf2b497",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xf2b497",
+   "new_hx": "c341554883ec208b"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 956,
+   "end": 972,
+   "form": "hex",
+   "hx": "c34883c430c34889",
+   "module": "game",
+   "old": "0xf2e4ca",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xf2e4ca",
+   "new_hx": "c34883c430c34889"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 999,
+   "end": 1015,
+   "form": "hex",
+   "hx": "c3b001c3836b0801",
+   "module": "game",
+   "old": "0x13021f6",
+   "state": "predicted (uncaptured, -0x10)",
+   "how": "uncaptured page near",
+   "new": "0x13021e6",
+   "new_hx": "c3b001c3836b0801"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1042,
+   "end": 1058,
+   "form": "hex",
+   "hx": "c3c34c8bdc415648",
+   "module": "game",
+   "old": "0x130326e",
+   "state": "predicted (uncaptured, -0x10)",
+   "how": "uncaptured page near",
+   "new": "0x130325e",
+   "new_hx": "c3c34c8bdc415648"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1085,
+   "end": 1101,
+   "form": "hex",
+   "hx": "c348adc338488944",
+   "module": "game",
+   "old": "0x1304060",
+   "state": "predicted (uncaptured, -0x10)",
+   "how": "uncaptured page near",
+   "new": "0x1304050",
+   "new_hx": "c348adc338488944"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1128,
+   "end": 1144,
+   "form": "hex",
+   "hx": "c34cadc3488bc8c3",
+   "module": "game",
+   "old": "0x130a558",
+   "state": "predicted (uncaptured, -0x10)",
+   "how": "uncaptured page near",
+   "new": "0x130a548",
+   "new_hx": "c34cadc3488bc8c3"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1171,
+   "end": 1187,
+   "form": "hex",
+   "hx": "c3c348895c240848",
+   "module": "game",
+   "old": "0x1315b0e",
+   "state": "proven",
+   "how": "only exact match within 0x1000 (moved -0x10)",
+   "new": "0x1315afe",
+   "new_hx": "c3c348895c240848"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1214,
+   "end": 1230,
+   "form": "hex",
+   "hx": "c3b001ebde8bd3c3",
+   "module": "game",
+   "old": "0x1316b78",
+   "state": "predicted (uncaptured, -0x10)",
+   "how": "no match on captured pages of .text",
+   "new": "0x1316b68",
+   "new_hx": "c3b001ebde8bd3c3"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1257,
+   "end": 1273,
+   "form": "hex",
+   "hx": "c30f1f0091cc3901",
+   "module": "game",
+   "old": "0x139cda8",
+   "state": "predicted (uncaptured, -0x10)",
+   "how": "no match on captured pages of .text",
+   "new": "0x139cd98",
+   "new_hx": "c30f1f0091cc3901"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1300,
+   "end": 1316,
+   "form": "hex",
+   "hx": "c38d41ff41898140",
+   "module": "game",
+   "old": "0x139d4f8",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x139d4e8",
+   "new_hx": "c38d41ff41898140"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1343,
+   "end": 1359,
+   "form": "hex",
+   "hx": "c34883ec38ba0800",
+   "module": "game",
+   "old": "0x14614a4",
+   "state": "ambiguous",
+   "how": "6 matches in .text"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1386,
+   "end": 1402,
+   "form": "hex",
+   "hx": "c34156836f0c0189",
+   "module": "game",
+   "old": "0x1469425",
+   "state": "predicted (uncaptured, -0x10)",
+   "how": "no match on captured pages of .text",
+   "new": "0x1469415",
+   "new_hx": "c34156836f0c0189"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1429,
+   "end": 1445,
+   "form": "hex",
+   "hx": "c34883ec20ba0100",
+   "module": "game",
+   "old": "0x146b426",
+   "state": "ambiguous",
+   "how": "60 matches in .text"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1472,
+   "end": 1488,
+   "form": "hex",
+   "hx": "c341575741544156",
+   "module": "game",
+   "old": "0x146f436",
+   "state": "predicted (uncaptured, -0x10)",
+   "how": "no match on captured pages of .text",
+   "new": "0x146f426",
+   "new_hx": "c341575741544156"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1515,
+   "end": 1531,
+   "form": "hex",
+   "hx": "c341544883ec28b8",
+   "module": "game",
+   "old": "0x14702d4",
+   "state": "predicted (uncaptured, -0x10)",
+   "how": "no match on captured pages of .text",
+   "new": "0x14702c4",
+   "new_hx": "c341544883ec28b8"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1558,
+   "end": 1574,
+   "form": "hex",
+   "hx": "c341574883ec3848",
+   "module": "game",
+   "old": "0x14724a6",
+   "state": "ambiguous",
+   "how": "100 matches in .text"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1601,
+   "end": 1617,
+   "form": "hex",
+   "hx": "c3899178040000c3",
+   "module": "game",
+   "old": "0x1473492",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1473482",
+   "new_hx": "c3899178040000c3"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1644,
+   "end": 1660,
+   "form": "hex",
+   "hx": "c348adc3208d4801",
+   "module": "game",
+   "old": "0x17e71d8",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x17e7698",
+   "new_hx": "c348adc3208d4801"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1687,
+   "end": 1703,
+   "form": "hex",
+   "hx": "c3adc38580000000",
+   "module": "game",
+   "old": "0x17e89c5",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x17e8e85",
+   "new_hx": "c3adc38580000000"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1730,
+   "end": 1746,
+   "form": "hex",
+   "hx": "c3adc308014883c4",
+   "module": "game",
+   "old": "0x1854023",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x18544e3",
+   "new_hx": "c3adc308014883c4"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1773,
+   "end": 1789,
+   "form": "hex",
+   "hx": "c3c3f30f1005b062",
+   "module": "game",
+   "old": "0x18570fe",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x18575be",
+   "new_hx": "c3c3f30f1005b062"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1816,
+   "end": 1832,
+   "form": "hex",
+   "hx": "c33bc20f85c5feff",
+   "module": "game",
+   "old": "0x185b269",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x185b729",
+   "new_hx": "c33bc20f85c5feff"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1859,
+   "end": 1875,
+   "form": "hex",
+   "hx": "c341adc383ec3848",
+   "module": "game",
+   "old": "0x185c202",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x185c6c2",
+   "new_hx": "c341adc383ec3848"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1902,
+   "end": 1918,
+   "form": "hex",
+   "hx": "c3adc3ec20405348",
+   "module": "game",
+   "old": "0x186022b",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x18606eb",
+   "new_hx": "c3adc3ec20405348"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1945,
+   "end": 1961,
+   "form": "hex",
+   "hx": "c348adc320c34889",
+   "module": "game",
+   "old": "0x1862a9a",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x1862f5a",
+   "new_hx": "c348adc320c34889"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 1988,
+   "end": 2004,
+   "form": "hex",
+   "hx": "c33bc875d4428b44",
+   "module": "game",
+   "old": "0x1865b63",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x1866023",
+   "new_hx": "c33bc875d4428b44"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 2031,
+   "end": 2047,
+   "form": "hex",
+   "hx": "c30f1f0044628601",
+   "module": "game",
+   "old": "0x18665b0",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x1866a70",
+   "new_hx": "c30f1f0044628601"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 2074,
+   "end": 2090,
+   "form": "hex",
+   "hx": "c3c3e93b99c0ff48",
+   "module": "game",
+   "old": "0x186750e",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "no match on captured pages of .text",
+   "new": "0x18679ce",
+   "new_hx": "c3c3e96b94c0ff48"
+  },
+  {
+   "file": "goose_bridge_combat/src/code_warmup_sites.lua",
+   "start": 2117,
+   "end": 2133,
+   "form": "hex",
+   "hx": "c3adc3ec38488b5c",
+   "module": "game",
+   "old": "0x186aba1",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "no match on captured pages of .text",
+   "new": "0x186b061",
+   "new_hx": "c3adc3ec38488b5c"
+  },
+  {
+   "file": "goose_bridge_combat/src/equipment_hold.lua",
+   "start": 1131,
+   "end": 1179,
+   "form": "hex",
+   "hx": "4585c00f8475010000415641574883ec3848895c24504c8b",
+   "module": "game",
+   "old": "0x1316d80",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1316d70",
+   "new_hx": "4585c00f8475010000415641574883ec3848895c24504c8b"
+  },
+  {
+   "file": "goose_bridge_combat/src/equipment_hold.lua",
+   "start": 1208,
+   "end": 1256,
+   "form": "hex",
+   "hx": "4585c00f8460010000415641574883ec3848895c24504c8b",
+   "module": "game",
+   "old": "0x1316f10",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1316f00",
+   "new_hx": "4585c00f8460010000415641574883ec3848895c24504c8b"
+  },
+  {
+   "file": "goose_bridge_combat/src/fx_resource_readiness.lua",
+   "start": 358,
+   "end": 406,
+   "form": "hex",
+   "hx": "4053415641574883ec30488b02488bd98b89c00200004533",
+   "module": "exe",
+   "old": "0x634510",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/fx_resource_readiness.lua",
+   "start": 509,
+   "end": 557,
+   "form": "hex",
+   "hx": "4c894424184889542410535556574155415641574883ec30",
+   "module": "exe",
+   "old": "0x634640",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/runtime.lua",
+   "start": 11943,
+   "end": 11991,
+   "form": "hex",
+   "hx": "415641574883ec283b158aef7902458bf1458bf84c8bd90f",
+   "module": "game",
+   "old": "0x884090",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x884090",
+   "new_hx": "415641574883ec283b158aef7902458bf1458bf84c8bd90f"
+  },
+  {
+   "file": "goose_bridge_combat/src/runtime.lua",
+   "start": 12914,
+   "end": 12966,
+   "form": "hex",
+   "hx": "40555741554881ec800000003b15763b61028bfa418be84c8be9",
+   "module": "game",
+   "old": "0xa0f4a0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xa0f4a0",
+   "new_hx": "40555741554881ec800000003b15763b61028bfa418be84c8be9"
+  },
+  {
+   "file": "goose_bridge_combat/src/runtime.lua",
+   "start": 14212,
+   "end": 14260,
+   "form": "hex",
+   "hx": "4053415641574883ec403b15784b8502458bf9458bf08bda",
+   "module": "game",
+   "old": "0x7ce4a0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x7ce4a0",
+   "new_hx": "4053415641574883ec403b15784b8502458bf9458bf08bda"
+  },
+  {
+   "file": "goose_bridge_combat/src/runtime.lua",
+   "start": 17019,
+   "end": 17069,
+   "form": "hex",
+   "hx": "4c8bdc55534156498d6ba84881ec40010000488b05d704d601",
+   "module": "game",
+   "old": "0x913b20",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x913b20",
+   "new_hx": "4c8bdc55534156498d6ba84881ec40010000488b05d704d601"
+  },
+  {
+   "file": "goose_bridge_combat/src/runtime.lua",
+   "start": 18432,
+   "end": 18480,
+   "form": "hex",
+   "hx": "48895c2408574883ec208bfae8cf91eaff488bc8488bd84c",
+   "module": "exe",
+   "old": "0x1f7470",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/runtime.lua",
+   "start": 18652,
+   "end": 18700,
+   "form": "hex",
+   "hx": "48895c2408574883ec208bda8bf9e8dd8feaff448bc38bd7",
+   "module": "exe",
+   "old": "0x1f7660",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/ship_return.lua",
+   "start": 4124,
+   "end": 4172,
+   "form": "hex",
+   "hx": "48895c2418574883ec20488bb9c00f00004c8bc94c8b5a10",
+   "module": "game",
+   "old": "0xb14df0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xb14df0",
+   "new_hx": "48895c2418574883ec20488bb9c00f00004c8bc94c8b5a10"
+  },
+  {
+   "file": "goose_bridge_combat/src/ship_visibility.lua",
+   "start": 376,
+   "end": 424,
+   "form": "hex",
+   "hx": "40574883ec20f30f104144488bf90f2ec17a237521f70100",
+   "module": "game",
+   "old": "0x146bbf0",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x146bbe0",
+   "new_hx": "40574883ec20f30f104144488bf90f2ec17a237521f70100"
+  },
+  {
+   "file": "goose_bridge_combat/src/support_weapons.lua",
+   "start": 337,
+   "end": 385,
+   "form": "hex",
+   "hx": "48895c241848896c24204889542410564883ec30443b05bd",
+   "module": "game",
+   "old": "0xa13450",
+   "state": "predicted (uncaptured, +0x0)",
+   "how": "uncaptured page near",
+   "new": "0xa13450",
+   "new_hx": "48895c241848896c24204889542410564883ec30443b05bd"
+  },
+  {
+   "file": "goose_bridge_combat/src/support_weapons.lua",
+   "start": 455,
+   "end": 503,
+   "form": "hex",
+   "hx": "4053415641574883ec403b15784b8502458bf9458bf08bda",
+   "module": "game",
+   "old": "0x7ce4a0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x7ce4a0",
+   "new_hx": "4053415641574883ec403b15784b8502458bf9458bf08bda"
+  },
+  {
+   "file": "goose_bridge_combat/src/support_weapons.lua",
+   "start": 566,
+   "end": 614,
+   "form": "hex",
+   "hx": "4885d20f84d50500004c8bdc5641554881ecf8000000488b",
+   "module": "game",
+   "old": "0xf2ebb0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xf2ebb0",
+   "new_hx": "4885d20f84d50500004c8bdc5641554881ecf8000000488b"
+  },
+  {
+   "file": "goose_bridge_combat/src/support_weapons.lua",
+   "start": 674,
+   "end": 722,
+   "form": "hex",
+   "hx": "40535741564883ec200f57c0488bca410f11004d8bf0488b",
+   "module": "game",
+   "old": "0x78ff30",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x78ff30",
+   "new_hx": "40535741564883ec200f57c0488bca410f11004d8bf0488b"
+  },
+  {
+   "file": "goose_bridge_combat/src/support_weapons.lua",
+   "start": 782,
+   "end": 834,
+   "form": "hex",
+   "hx": "40555741554881ec800000003b15763b61028bfa418be84c8be9",
+   "module": "game",
+   "old": "0xa0f4a0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xa0f4a0",
+   "new_hx": "40555741554881ec800000003b15763b61028bfa418be84c8be9"
+  },
+  {
+   "file": "goose_bridge_combat/src/support_weapons.lua",
+   "start": 912,
+   "end": 960,
+   "form": "hex",
+   "hx": "40535541554883ec4048897c2468418be84c896424708bda",
+   "module": "game",
+   "old": "0xa12c30",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xa12c30",
+   "new_hx": "40535541554883ec4048897c2468418be84c896424708bda"
+  },
+  {
+   "file": "goose_bridge_combat/src/support_weapons.lua",
+   "start": 1015,
+   "end": 1069,
+   "form": "hex",
+   "hx": "48895c2408574883ec303b152c530f028bda488bf90f84d4000000",
+   "module": "game",
+   "old": "0xf2e6a0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xf2e6a0",
+   "new_hx": "48895c2408574883ec303b152c530f028bda488bf90f84d4000000"
+  },
+  {
+   "file": "goose_bridge_combat/src/support_weapons.lua",
+   "start": 1139,
+   "end": 1187,
+   "form": "hex",
+   "hx": "4585c00f8475010000415641574883ec3848895c24504c8b",
+   "module": "game",
+   "old": "0x1316d80",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1316d70",
+   "new_hx": "4585c00f8475010000415641574883ec3848895c24504c8b"
+  },
+  {
+   "file": "goose_bridge_combat/src/support_weapons.lua",
+   "start": 1272,
+   "end": 1320,
+   "form": "hex",
+   "hx": "4053415641574883ec30488b02488bd98b89c00200004533",
+   "module": "exe",
+   "old": "0x634510",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/support_weapons.lua",
+   "start": 1417,
+   "end": 1465,
+   "form": "hex",
+   "hx": "4c894424184889542410535556574155415641574883ec30",
+   "module": "exe",
+   "old": "0x634640",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/support_weapons.lua",
+   "start": 1536,
+   "end": 1584,
+   "form": "hex",
+   "hx": "4c8bdc49895b1049897320574881eca0000000488b05168c",
+   "module": "game",
+   "old": "0xf2b3e0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xf2b3e0",
+   "new_hx": "4c8bdc49895b1049897320574881eca0000000488b05168c"
+  },
+  {
+   "file": "goose_bridge_combat/src/support_weapons.lua",
+   "start": 1656,
+   "end": 1704,
+   "form": "hex",
+   "hx": "415641574883ec283b152ae46402450fb6f1458bf84c8bd1",
+   "module": "game",
+   "old": "0x9d4bf0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x9d4bf0",
+   "new_hx": "415641574883ec283b152ae46402450fb6f1458bf84c8bd1"
+  },
+  {
+   "file": "goose_bridge_combat/src/ui_atlas_readiness.lua",
+   "start": 158,
+   "end": 206,
+   "form": "hex",
+   "hx": "48895c2410488b05ecd37a0133db4d8bc848895c24084c8b",
+   "module": "exe",
+   "old": "0x313600",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/ui_atlas_readiness.lua",
+   "start": 297,
+   "end": 345,
+   "form": "hex",
+   "hx": "4053415641574883ec30488b02488bd98b89c00200004533",
+   "module": "exe",
+   "old": "0x634510",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/ui_material_readiness.lua",
+   "start": 544,
+   "end": 592,
+   "form": "hex",
+   "hx": "4053415641574883ec30488b02488bd98b89c00200004533",
+   "module": "exe",
+   "old": "0x634510",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/ui_material_readiness.lua",
+   "start": 700,
+   "end": 748,
+   "form": "hex",
+   "hx": "4c894424184889542410535556574155415641574883ec30",
+   "module": "exe",
+   "old": "0x634640",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/ui_package_lease.lua",
+   "start": 185,
+   "end": 233,
+   "form": "hex",
+   "hx": "4585c00f8475010000415641574883ec3848895c24504c8b",
+   "module": "game",
+   "old": "0x1316d80",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1316d70",
+   "new_hx": "4585c00f8475010000415641574883ec3848895c24504c8b"
+  },
+  {
+   "file": "goose_bridge_combat/src/ui_package_lease.lua",
+   "start": 262,
+   "end": 310,
+   "form": "hex",
+   "hx": "4585c00f8460010000415641574883ec3848895c24504c8b",
+   "module": "game",
+   "old": "0x1316f10",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1316f00",
+   "new_hx": "4585c00f8460010000415641574883ec3848895c24504c8b"
+  },
+  {
+   "file": "goose_bridge_combat/src/ui_package_lease.lua",
+   "start": 341,
+   "end": 385,
+   "form": "hex",
+   "hx": "488bd1488b0d7e017d01488b8900040000e97a543500",
+   "module": "exe",
+   "old": "0x2f0840",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/ui_package_lease.lua",
+   "start": 410,
+   "end": 454,
+   "form": "hex",
+   "hx": "488bd1488b0d1eff7c01488b8900040000e92a563500",
+   "module": "exe",
+   "old": "0x2f0aa0",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/ui_package_lease.lua",
+   "start": 479,
+   "end": 527,
+   "form": "hex",
+   "hx": "48895c2408574883ec20488b05f7fa7c01488bd1488bf948",
+   "module": "exe",
+   "old": "0x2f0ec0",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "goose_bridge_combat/src/ui_package_recovery.lua",
+   "start": 228,
+   "end": 272,
+   "form": "hex",
+   "hx": "488bd1488b0d7e017d01488b8900040000e97a543500",
+   "module": "exe",
+   "old": "0x2f0840",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 7256,
+   "end": 7304,
+   "form": "hex",
+   "hx": "488bc4488958084889701048897818554154415541564157",
+   "module": "game",
+   "old": "0x18540a0",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x1854560",
+   "new_hx": "488bc4488958084889701048897818554154415541564157"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 7324,
+   "end": 7372,
+   "form": "hex",
+   "hx": "488bc44889580848897010488978185541564157488d68a9",
+   "module": "game",
+   "old": "0x185b500",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x185b9c0",
+   "new_hx": "488bc44889580848897010488978185541564157488d68a9"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 7392,
+   "end": 7440,
+   "form": "hex",
+   "hx": "4c8bdc554155498dab48ffffff4881eca8010000488b05d5",
+   "module": "game",
+   "old": "0x1857120",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x18575e0",
+   "new_hx": "4c8bdc554155498dab48ffffff4881eca8010000488b05d5"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 7460,
+   "end": 7508,
+   "form": "hex",
+   "hx": "4c8bdc53554881ecd8000000410f2973c8488b05b87de100",
+   "module": "game",
+   "old": "0x185c240",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x185c700",
+   "new_hx": "4c8bdc53554881ecd8000000410f2973c8488b05f878e100"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 7528,
+   "end": 7576,
+   "form": "hex",
+   "hx": "488bc4488958084889701048897818554154415541564157",
+   "module": "game",
+   "old": "0x1860960",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x1860e20",
+   "new_hx": "488bc4488958084889701048897818554154415541564157"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 7596,
+   "end": 7644,
+   "form": "hex",
+   "hx": "48895c24105556574154415541564157488bec4883ec700f",
+   "module": "game",
+   "old": "0x17e71f0",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x17e76b0",
+   "new_hx": "48895c24105556574154415541564157488bec4883ec700f"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 7664,
+   "end": 7712,
+   "form": "hex",
+   "hx": "488bc4488958104889681848897020574154415541564157",
+   "module": "game",
+   "old": "0x1862e50",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x1863310",
+   "new_hx": "488bc4488958104889681848897020574154415541564157"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 7732,
+   "end": 7780,
+   "form": "hex",
+   "hx": "488bc4488958185556574154415541564157488d68a14881",
+   "module": "game",
+   "old": "0x17e8bf0",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x17e90b0",
+   "new_hx": "488bc4488958185556574154415541564157488d68a14881"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 7800,
+   "end": 7848,
+   "form": "hex",
+   "hx": "40534883ec204c8bca488bd9488b91e00000004885d27454",
+   "module": "game",
+   "old": "0x146f6e0",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x146f6d0",
+   "new_hx": "40534883ec204c8bca488bd9488b91e00000004885d27454"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 7868,
+   "end": 7916,
+   "form": "hex",
+   "hx": "488b81e00000004532c94c8bc14885c0742f0f1f40006666",
+   "module": "game",
+   "old": "0x146f3e0",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x146f3d0",
+   "new_hx": "488b81e00000004532c94c8bc14885c0742f0f1f40006666"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 7936,
+   "end": 7984,
+   "form": "hex",
+   "hx": "40534883ec20488bd9e8a20b00008b03c1e81283e00f83f8",
+   "module": "game",
+   "old": "0x1470e50",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1470e40",
+   "new_hx": "40534883ec20488bd9e8a20b00008b03c1e81283e00f83f8"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8003,
+   "end": 8051,
+   "form": "hex",
+   "hx": "48895c2408574883ec20488b1a488bfa4c8b89d00f00004c",
+   "module": "game",
+   "old": "0xb14ce0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xb14ce0",
+   "new_hx": "48895c2408574883ec20488b1a488bfa4c8b89d00f00004c"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8070,
+   "end": 8118,
+   "form": "hex",
+   "hx": "48895c2418574883ec20488bb9c00f00004c8bc94c8b5a10",
+   "module": "game",
+   "old": "0xb14df0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xb14df0",
+   "new_hx": "48895c2418574883ec20488bb9c00f00004c8bc94c8b5a10"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8138,
+   "end": 8186,
+   "form": "hex",
+   "hx": "40574883ec20f30f104144488bf90f2ec17a237521f70100",
+   "module": "game",
+   "old": "0x146bbf0",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x146bbe0",
+   "new_hx": "40574883ec20f30f104144488bf90f2ec17a237521f70100"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8205,
+   "end": 8253,
+   "form": "hex",
+   "hx": "4883ec48488b0565f6b5014833c448894424388b0148895c",
+   "module": "game",
+   "old": "0xb149a0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xb149a0",
+   "new_hx": "4883ec48488b0565f6b5014833c448894424388b0148895c"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8273,
+   "end": 8321,
+   "form": "hex",
+   "hx": "4883ec3880b9d0bc0000000f850e010000f30f101d8b75b8",
+   "module": "game",
+   "old": "0x1865a40",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x1865f00",
+   "new_hx": "4883ec3880b9d0bc0000000f850e010000f30f101d8b75b8"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8341,
+   "end": 8389,
+   "form": "hex",
+   "hx": "40564881ec90000000f30f102d2391f7000f28e30f297c24",
+   "module": "game",
+   "old": "0x1473eb0",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1473ea0",
+   "new_hx": "40564881ec90000000f30f102d2391f7000f28e30f297c24"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8409,
+   "end": 8457,
+   "form": "hex",
+   "hx": "4053574883ec78f30f104144410fb6d90f2ec1488bf90f8a",
+   "module": "game",
+   "old": "0x146b990",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x146b980",
+   "new_hx": "4053574883ec78f30f104144410fb6d90f2ec1488bf90f8a"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8477,
+   "end": 8525,
+   "form": "hex",
+   "hx": "40554883ec3080b98897080000488be90f84e30600004889",
+   "module": "game",
+   "old": "0x139ce30",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x139ce20",
+   "new_hx": "40554883ec3080b98897080000488be90f84e30600004889"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8545,
+   "end": 8569,
+   "form": "hex",
+   "hx": "488d4d08e89e3a0d00488d8d",
+   "module": "game",
+   "old": "0x139d3a9",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x139d399",
+   "new_hx": "488d4d08e89e3a0d00488d8d"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8589,
+   "end": 8637,
+   "form": "hex",
+   "hx": "40554883ec3080b96cb9290000488be90f84790400004889",
+   "module": "game",
+   "old": "0x130a560",
+   "state": "predicted (uncaptured, -0x10)",
+   "how": "uncaptured page near",
+   "new": "0x130a550",
+   "new_hx": "40554883ec3080b96cb9290000488be90f84790400004889"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8657,
+   "end": 8705,
+   "form": "hex",
+   "hx": "40534883ec20448b09488bd9418bc1c1e806a8017450418b",
+   "module": "game",
+   "old": "0x1469bb0",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1469ba0",
+   "new_hx": "40534883ec20448b09488bd9418bc1c1e806a8017450418b"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8725,
+   "end": 8773,
+   "form": "hex",
+   "hx": "4154415641574883ec304c8bb9e0000000440fb6e24c8bf1",
+   "module": "game",
+   "old": "0x146fce0",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x146fcd0",
+   "new_hx": "4154415641574883ec304c8bb9e0000000440fb6e24c8bf1"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8793,
+   "end": 8841,
+   "form": "hex",
+   "hx": "8b01c1e81283e00f83c0fd83f80a77444c8d0529d8b8fe41",
+   "module": "game",
+   "old": "0x14727c0",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x14727b0",
+   "new_hx": "8b01c1e81283e00f83c0fd83f80a77444c8d0539d8b8fe41"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8860,
+   "end": 8908,
+   "form": "hex",
+   "hx": "48895c240848896c241856574154415641574883ec308bda",
+   "module": "game",
+   "old": "0xb27700",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xb27700",
+   "new_hx": "48895c240848896c241856574154415641574883ec308bda"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8927,
+   "end": 8939,
+   "form": "hex",
+   "hx": "899f0ce30a00",
+   "module": "game",
+   "old": "0xb277fc",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xb277fc",
+   "new_hx": "899f0ce30a00"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 8959,
+   "end": 9007,
+   "form": "hex",
+   "hx": "488bc4488958084889701048897818554154415541564157",
+   "module": "game",
+   "old": "0x18668d0",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x1866d90",
+   "new_hx": "488bc4488958084889701048897818554154415541564157"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 9027,
+   "end": 9075,
+   "form": "hex",
+   "hx": "488bc4488958084889701048897818554154415541564157",
+   "module": "game",
+   "old": "0x1867520",
+   "state": "proven",
+   "how": "the only match at its shift run (+0x4c0); 2 matches near",
+   "new": "0x18679e0",
+   "new_hx": "488bc4488958084889701048897818554154415541564157"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 9094,
+   "end": 9142,
+   "form": "hex",
+   "hx": "48895c24084889742410574883ec20410fb6f1488bda488b",
+   "module": "game",
+   "old": "0xac3520",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xac3520",
+   "new_hx": "48895c24084889742410574883ec20410fb6f1488bda488b"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 9161,
+   "end": 9209,
+   "form": "hex",
+   "hx": "41574883ec50488b056305bb014833c448894424388b0144",
+   "module": "game",
+   "old": "0xac3aa0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xac3aa0",
+   "new_hx": "41574883ec50488b056305bb014833c448894424388b0144"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 9229,
+   "end": 9277,
+   "form": "hex",
+   "hx": "48895c2408574883ec6080b9d01c0000000fb6fa488bd90f",
+   "module": "game",
+   "old": "0x186ac00",
+   "state": "proven",
+   "how": "only exact match within 0x1000 (moved +0x4c0)",
+   "new": "0x186b0c0",
+   "new_hx": "48895c2408574883ec6080b9d01c0000000fb6fa488bd90f"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 9297,
+   "end": 9345,
+   "form": "hex",
+   "hx": "498d8f10b20100c745d40000003f4533c9488b55d041b858",
+   "module": "game",
+   "old": "0x1302c1c",
+   "state": "predicted (uncaptured, -0x10)",
+   "how": "uncaptured page near",
+   "new": "0x1302c0c",
+   "new_hx": "498d8f10b20100c745d40000003f4533c9488b55d041b858"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 9365,
+   "end": 9413,
+   "form": "hex",
+   "hx": "498d8e10b20100e8ddd81600498d8e08cf0100e8d1d81600",
+   "module": "game",
+   "old": "0x1303567",
+   "state": "predicted (uncaptured, -0x10)",
+   "how": "uncaptured page near",
+   "new": "0x1303557",
+   "new_hx": "498d8e10b20100e8ddd81600498d8e08cf0100e8d1d81600"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 9433,
+   "end": 9481,
+   "form": "hex",
+   "hx": "448bce448bc30f28cf488bcfe8c7255600498d8e08cf0100",
+   "module": "game",
+   "old": "0x1304f48",
+   "state": "predicted (uncaptured, -0x10)",
+   "how": "uncaptured page near",
+   "new": "0x1304f38",
+   "new_hx": "448bce448bc30f28cf488bcfe8972a5600498d8e08cf0100"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 9501,
+   "end": 9549,
+   "form": "hex",
+   "hx": "498d9e30030000488bcbe808b1bfff4584ed0f84b4000000",
+   "module": "game",
+   "old": "0x1866b29",
+   "state": "predicted (uncaptured, +0x4c0)",
+   "how": "uncaptured page near",
+   "new": "0x1866fe9",
+   "new_hx": "498d9e30030000488bcbe838acbfff4584ed0f84b4000000"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 9569,
+   "end": 9617,
+   "form": "hex",
+   "hx": "40534883ec20ba03000000488bd9e80d7d000048c7442430",
+   "module": "game",
+   "old": "0x1461c40",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1461c30",
+   "new_hx": "40534883ec20ba03000000488bd9e80d7d000048c7442430"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 28817,
+   "end": 28827,
+   "form": "hex",
+   "hx": "e90b85f4ff",
+   "module": "exe",
+   "old": "0x311b80",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "dll/native/weapon_menu.cpp",
+   "start": 28968,
+   "end": 29032,
+   "form": "hex",
+   "hx": "405356574883ec30488b8180000000be0800000048896c2450488bfa488be94c",
+   "module": "exe",
+   "old": "0x25a090",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "tests-ported/tests/animation_io_fixture.lua",
+   "start": 7094,
+   "end": 7142,
+   "form": "hex",
+   "hx": "4885c97471488b055c4b9a02448bc14c8b90f88ef70048b8",
+   "module": "game",
+   "old": "0x522910",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x522910",
+   "new_hx": "4885c97471488b055c4b9a02448bc14c8b90f88ef70048b8"
+  },
+  {
+   "file": "tests-ported/tests/animation_io_fixture.lua",
+   "start": 7165,
+   "end": 7213,
+   "form": "hex",
+   "hx": "4883ec284c8bd14885c9750733c04883c428c38b41083b05",
+   "module": "game",
+   "old": "0x522dd0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x522dd0",
+   "new_hx": "4883ec284c8bd14885c9750733c04883c428c38b41083b05"
+  },
+  {
+   "file": "tests-ported/tests/animation_io_fixture.lua",
+   "start": 7236,
+   "end": 7284,
+   "form": "hex",
+   "hx": "48895c240848896c2410488974241848897c242041564883",
+   "module": "game",
+   "old": "0xa2bc40",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xa2bc40",
+   "new_hx": "48895c240848896c2410488974241848897c242041564883"
+  },
+  {
+   "file": "tests-ported/tests/clip_lease_fixture.lua",
+   "start": 590,
+   "end": 638,
+   "form": "hex",
+   "hx": "4053574883ec384c8bd9498bf84881c1e80200004c8bd2e8",
+   "module": "exe",
+   "old": "0x635890",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "tests-ported/tests/clip_lease_fixture.lua",
+   "start": 657,
+   "end": 705,
+   "form": "hex",
+   "hx": "48895c241848896c242056415441564881ecb0000000448b",
+   "module": "exe",
+   "old": "0x636e40",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "tests-ported/tests/clip_lease_fixture.lua",
+   "start": 724,
+   "end": 772,
+   "form": "hex",
+   "hx": "4585c00f84090200005541564883ec3848895c24504c8bf2",
+   "module": "exe",
+   "old": "0x63abd0",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "tests-ported/tests/clip_lease_fixture.lua",
+   "start": 791,
+   "end": 839,
+   "form": "hex",
+   "hx": "48895424105556415441564157488dac24e0feffff4881ec",
+   "module": "exe",
+   "old": "0x637ae0",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "tests-ported/tests/ffi_binding_cache_fixture.lua",
+   "start": 564,
+   "end": 612,
+   "form": "hex",
+   "hx": "48895c2408574883ec20488b1a488bfa4c8b89d00f00004c",
+   "module": "game",
+   "old": "0xb14ce0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xb14ce0",
+   "new_hx": "48895c2408574883ec20488b1a488bfa4c8b89d00f00004c"
+  },
+  {
+   "file": "tests-ported/tests/ffi_binding_cache_fixture.lua",
+   "start": 631,
+   "end": 679,
+   "form": "hex",
+   "hx": "48895c2418574883ec20488bb9c00f00004c8bc94c8b5a10",
+   "module": "game",
+   "old": "0xb14df0",
+   "state": "proven",
+   "how": "in place",
+   "new": "0xb14df0",
+   "new_hx": "48895c2418574883ec20488bb9c00f00004c8bc94c8b5a10"
+  },
+  {
+   "file": "tests-ported/tests/ffi_binding_cache_fixture.lua",
+   "start": 698,
+   "end": 746,
+   "form": "hex",
+   "hx": "405355574883ec203b150a327a02418bf88bda488be90f84",
+   "module": "game",
+   "old": "0x87fe10",
+   "state": "proven",
+   "how": "in place",
+   "new": "0x87fe10",
+   "new_hx": "405355574883ec203b150a327a02418bf88bda488be90f84"
+  },
+  {
+   "file": "tests-ported/tests/ffi_binding_cache_fixture.lua",
+   "start": 766,
+   "end": 814,
+   "form": "hex",
+   "hx": "48895c240848896c24104889742418574883ec204c8bd94c",
+   "module": "game",
+   "old": "0x1316250",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1316240",
+   "new_hx": "48895c240848896c24104889742418574883ec204c8bd94c"
+  },
+  {
+   "file": "tests-ported/tests/ffi_binding_cache_fixture.lua",
+   "start": 834,
+   "end": 882,
+   "form": "hex",
+   "hx": "48895c240848896c2410488974241848897c242041544156",
+   "module": "game",
+   "old": "0x1315c80",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1315c70",
+   "new_hx": "48895c240848896c2410488974241848897c242041544156"
+  },
+  {
+   "file": "tests-ported/tests/ffi_binding_cache_fixture.lua",
+   "start": 902,
+   "end": 950,
+   "form": "hex",
+   "hx": "48896c2418564883ec204c8bd94c8bca488bcae848322aff",
+   "module": "game",
+   "old": "0x1315de0",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1315dd0",
+   "new_hx": "48896c2418564883ec204c8bd94c8bca488bcae858322aff"
+  },
+  {
+   "file": "tests-ported/tests/package_lease_fixture.lua",
+   "start": 2635,
+   "end": 2683,
+   "form": "hex",
+   "hx": "4585c00f8475010000415641574883ec3848895c24504c8b",
+   "module": "game",
+   "old": "0x1316d80",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1316d70",
+   "new_hx": "4585c00f8475010000415641574883ec3848895c24504c8b"
+  },
+  {
+   "file": "tests-ported/tests/package_lease_fixture.lua",
+   "start": 2707,
+   "end": 2755,
+   "form": "hex",
+   "hx": "4585c00f8460010000415641574883ec3848895c24504c8b",
+   "module": "game",
+   "old": "0x1316f10",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1316f00",
+   "new_hx": "4585c00f8460010000415641574883ec3848895c24504c8b"
+  },
+  {
+   "file": "tests-ported/compat/lll-0.1.14/tests/ammo_console_native_fixture.lua",
+   "start": 3001,
+   "end": 3049,
+   "form": "hex",
+   "hx": "4883ec483b157e1161024c8b15b72c4b020f297424200f28",
+   "module": "game",
+   "old": "0xa11ea0",
+   "state": "predicted (uncaptured, +0x0)",
+   "how": "uncaptured page near",
+   "new": "0xa11ea0",
+   "new_hx": "4883ec483b157e1161024c8b15b72c4b020f297424200f28"
+  },
+  {
+   "file": "tests-ported/compat/lll-0.1.14/tests/fx_resource_fixture.lua",
+   "start": 1781,
+   "end": 1829,
+   "form": "hex",
+   "hx": "4053415641574883ec30488b02488bd98b89c00200004533",
+   "module": "exe",
+   "old": "0x634510",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "tests-ported/compat/lll-0.1.14/tests/fx_resource_fixture.lua",
+   "start": 1834,
+   "end": 1882,
+   "form": "hex",
+   "hx": "4c894424184889542410535556574155415641574883ec30",
+   "module": "exe",
+   "old": "0x634640",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "tests-ported/compat/lll-0.1.14/tests/ui_atlas_fixture.lua",
+   "start": 1342,
+   "end": 1390,
+   "form": "hex",
+   "hx": "48895c2410488b05ecd37a0133db4d8bc848895c24084c8b",
+   "module": "exe",
+   "old": "0x313600",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "tests-ported/compat/lll-0.1.14/tests/ui_atlas_fixture.lua",
+   "start": 1422,
+   "end": 1470,
+   "form": "hex",
+   "hx": "4053415641574883ec30488b02488bd98b89c00200004533",
+   "module": "exe",
+   "old": "0x634510",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "tests-ported/compat/lll-0.1.14/tests/ui_package_fixture.lua",
+   "start": 1590,
+   "end": 1638,
+   "form": "hex",
+   "hx": "4585c00f8475010000415641574883ec3848895c24504c8b",
+   "module": "game",
+   "old": "0x1316d80",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1316d70",
+   "new_hx": "4585c00f8475010000415641574883ec3848895c24504c8b"
+  },
+  {
+   "file": "tests-ported/compat/lll-0.1.14/tests/ui_package_fixture.lua",
+   "start": 1653,
+   "end": 1701,
+   "form": "hex",
+   "hx": "4585c00f8460010000415641574883ec3848895c24504c8b",
+   "module": "game",
+   "old": "0x1316f10",
+   "state": "proven",
+   "how": "moved -0x10 with a neighbour",
+   "new": "0x1316f00",
+   "new_hx": "4585c00f8460010000415641574883ec3848895c24504c8b"
+  },
+  {
+   "file": "tests-ported/compat/lll-0.1.14/tests/ui_package_fixture.lua",
+   "start": 1738,
+   "end": 1782,
+   "form": "hex",
+   "hx": "488bd1488b0d7e017d01488b8900040000e97a543500",
+   "module": "exe",
+   "old": "0x2f0840",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "tests-ported/compat/lll-0.1.14/tests/ui_package_fixture.lua",
+   "start": 1811,
+   "end": 1855,
+   "form": "hex",
+   "hx": "488bd1488b0d1eff7c01488b8900040000e92a563500",
+   "module": "exe",
+   "old": "0x2f0aa0",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "tests-ported/compat/lll-0.1.14/tests/ui_package_fixture.lua",
+   "start": 1884,
+   "end": 1932,
+   "form": "hex",
+   "hx": "48895c2408574883ec20488b05f7fa7c01488bd1488bf948",
+   "module": "exe",
+   "old": "0x2f0ec0",
+   "state": "exe unchanged"
+  },
+  {
+   "file": "tests-ported/compat/lll-0.1.14/tests/ui_package_recovery_fixture.lua",
+   "start": 1730,
+   "end": 1774,
+   "form": "hex",
+   "hx": "488bd1488b0d7e017d01488b8900040000e97a543500",
+   "module": "exe",
+   "old": "0x2f0840",
+   "state": "exe unchanged"
+  }
+ ],
+ "values": [
+  {
+   "old": "0x52200c",
+   "new": "0x52200c",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0x522910",
+   "new": "0x522910",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 2
+  },
+  {
+   "old": "0x5229a0",
+   "new": "0x5229a0",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0x522a50",
+   "new": "0x522a50",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0x522dd0",
+   "new": "0x522dd0",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 2
+  },
+  {
+   "old": "0x5430c0",
+   "new": "0x5430c0",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0x5439f0",
+   "new": "0x5439f0",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0x543a70",
+   "new": "0x543a70",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0x78fa55",
+   "new": "0x78fa55",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0x78ff30",
+   "new": "0x78ff30",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 2
+  },
+  {
+   "old": "0x7ce493",
+   "new": "0x7ce493",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0x7ce4a0",
+   "new": "0x7ce4a0",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 4
+  },
+  {
+   "old": "0x87f04c",
+   "new": "0x87f04c",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0x87fe10",
+   "new": "0x87fe10",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 2
+  },
+  {
+   "old": "0x884084",
+   "new": "0x884084",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0x884090",
+   "new": "0x884090",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 2
+  },
+  {
+   "old": "0x9132e2",
+   "new": "0x9132e2",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0x913b20",
+   "new": "0x913b20",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 2
+  },
+  {
+   "old": "0x9d4ae9",
+   "new": "0x9d4ae9",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0x9d4bf0",
+   "new": "0x9d4bf0",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 3
+  },
+  {
+   "old": "0xa0f4a0",
+   "new": "0xa0f4a0",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 4
+  },
+  {
+   "old": "0xa0fbd5",
+   "new": "0xa0fbd5",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0xa113c6",
+   "new": "0xa113c6",
+   "section": ".text",
+   "state": "predicted",
+   "how": "shift run +0x0 (uncaptured page near)",
+   "uses": 1
+  },
+  {
+   "old": "0xa11ea0",
+   "new": "0xa11ea0",
+   "section": ".text",
+   "state": "predicted",
+   "how": "shift run +0x0 (uncaptured page near)",
+   "uses": 2
+  },
+  {
+   "old": "0xa121af",
+   "new": "0xa121af",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0xa12c30",
+   "new": "0xa12c30",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 2
+  },
+  {
+   "old": "0xa1322e",
+   "new": "0xa1322e",
+   "section": ".text",
+   "state": "predicted",
+   "how": "shift run +0x0 (uncaptured page near)",
+   "uses": 1
+  },
+  {
+   "old": "0xa13450",
+   "new": "0xa13450",
+   "section": ".text",
+   "state": "predicted",
+   "how": "shift run +0x0 (uncaptured page near)",
+   "uses": 2
+  },
+  {
+   "old": "0xa2b0ab",
+   "new": "0xa2b0ab",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0xa2bc40",
+   "new": "0xa2bc40",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 2
+  },
+  {
+   "old": "0xac328d",
+   "new": "0xac328d",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0xac3520",
+   "new": "0xac3520",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0xac3aa0",
+   "new": "0xac3aa0",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0xb14992",
+   "new": "0xb14992",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0xb149a0",
+   "new": "0xb149a0",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0xb14ce0",
+   "new": "0xb14ce0",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 4
+  },
+  {
+   "old": "0xb14df0",
+   "new": "0xb14df0",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 6
+  },
+  {
+   "old": "0xb27700",
+   "new": "0xb27700",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0xb277fc",
+   "new": "0xb277fc",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0xb27a8a",
+   "new": "0xb27a8a",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0xf2b3e0",
+   "new": "0xf2b3e0",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 3
+  },
+  {
+   "old": "0xf2b497",
+   "new": "0xf2b497",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0xf2e4ca",
+   "new": "0xf2e4ca",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 1
+  },
+  {
+   "old": "0xf2e6a0",
+   "new": "0xf2e6a0",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 2
+  },
+  {
+   "old": "0xf2ebb0",
+   "new": "0xf2ebb0",
+   "section": ".text",
+   "state": "proven",
+   "how": "in place",
+   "uses": 3
+  },
+  {
+   "old": "0x14614a4",
+   "new": "0x1461494",
+   "section": ".text",
+   "state": "predicted",
+   "how": "shift run -0x10 (no match on captured pages of .text)",
+   "uses": 1
+  },
+  {
+   "old": "0x146b426",
+   "new": "0x146b416",
+   "section": ".text",
+   "state": "predicted",
+   "how": "shift run -0x10 (no match on captured pages of .text)",
+   "uses": 1
+  },
+  {
+   "old": "0x14724a6",
+   "new": "0x1472496",
+   "section": ".text",
+   "state": "predicted",
+   "how": "shift run -0x10 (no match on captured pages of .text)",
+   "uses": 1
+  },
+  {
+   "old": "0x2ec46e0",
+   "new": "0x2ec46e0",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x1a0b10, 0x2f7a1d, 0x49769d, 0x55f1b6, 0x59b15e, 0x5d3699)",
+   "uses": 19
+  },
+  {
+   "old": "0x2ec4730",
+   "new": "0x2ec4730",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x3c5ad9, 0x3c7cc4, 0x51cdf6, 0x55532f, 0x57c74a, 0x59af89)",
+   "uses": 19
+  },
+  {
+   "old": "0x2ec4850",
+   "new": "0x2ec4850",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x558ecd, 0x56f57f, 0x5dce37, 0x636da4, 0x6bd928, 0x6c875c)",
+   "uses": 13
+  },
+  {
+   "old": "0x2ec4898",
+   "new": "0x2ec4898",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x3c509e, 0x4db00e, 0x4ef30f, 0x546ce0, 0x57025a, 0x5a4a0c)",
+   "uses": 9
+  },
+  {
+   "old": "0x2ec4940",
+   "new": "0x2ec4940",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x4ed454, 0x4eed6b, 0x527622, 0x553dff, 0x556ff1, 0x5999b9)",
+   "uses": 8
+  },
+  {
+   "old": "0x2ec4b68",
+   "new": "0x2ec4b68",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x3ca2b0, 0x4df051, 0x4e7580, 0x4ec249, 0x5378f2, 0x5709ca)",
+   "uses": 18
+  },
+  {
+   "old": "0x2ec50a0",
+   "new": "0x2ec50a0",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x522df2, 0x5491da, 0x599671, 0xa2a1ec, 0xa2b35a, 0x13810cd)",
+   "uses": 2
+  },
+  {
+   "old": "0x2ec5158",
+   "new": "0x2ec5158",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x4d21ab, 0x4e9777, 0x4ec063, 0x541602, 0x57f069, 0x59a5a5)",
+   "uses": 5
+  },
+  {
+   "old": "0x2ec5180",
+   "new": "0x2ec5180",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x3c2dfa, 0x4db7bf, 0x4df239, 0x4edb6f, 0x4ef83d, 0x56ec48)",
+   "uses": 23
+  },
+  {
+   "old": "0x2ec51c8",
+   "new": "0x2ec51c8",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x4e9b6e, 0x4eadf0, 0x5713c1, 0x59a1fb, 0x5a4b32, 0x5dca99)",
+   "uses": 4
+  },
+  {
+   "old": "0x2ec5230",
+   "new": "0x2ec5230",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0xc6adf, 0x4d0bcb, 0x4ee74e, 0x508f76, 0x536b82, 0x56f00a)",
+   "uses": 3
+  },
+  {
+   "old": "0x2ec52a0",
+   "new": "0x2ec52a0",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x51bba5, 0x5827ad, 0x583c02, 0x584ddc, 0x58606c, 0x587129)",
+   "uses": 1
+  },
+  {
+   "old": "0x2ec7478",
+   "new": "0x2ec7478",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0xbdae3, 0x16ed1f, 0x1ab948, 0x27d48f, 0x29a9a9, 0x3145d0)",
+   "uses": 23
+  },
+  {
+   "old": "0x300bd88",
+   "new": "0x300bd88",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x5ca8b3, 0x63e8eb, 0x6d04fb, 0x87f295, 0x904041, 0x9de4ad)",
+   "uses": 10
+  },
+  {
+   "old": "0x300bdd0",
+   "new": "0x300bdd0",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x3c2d56, 0x3c57f6, 0x3c95df, 0x3cab5b, 0x3cbe87, 0x3ce351)",
+   "uses": 21
+  },
+  {
+   "old": "0x300be00",
+   "new": "0x300be00",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x5a4663, 0x5ca597, 0x5efea2, 0x5f5550, 0x629c96, 0x6364db)",
+   "uses": 3
+  },
+  {
+   "old": "0x301c0c0",
+   "new": "0x301c0c0",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x5f52db, 0x69ebe6, 0x774532, 0x9d8c89, 0xad40a4, 0xafda6d)",
+   "uses": 15
+  },
+  {
+   "old": "0x301c128",
+   "new": "0x301c128",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x54cee2, 0x54eb8f, 0x767495, 0x7693f7, 0x76b6d1, 0x773692)",
+   "uses": 6
+  },
+  {
+   "old": "0x301c140",
+   "new": "0x301c140",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x5a37a5, 0x62a491, 0x64bba5, 0x67cad1, 0x6bb1c7, 0x70db1e)",
+   "uses": 2
+  },
+  {
+   "old": "0x301c148",
+   "new": "0x301c148",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x56ac73, 0x5a45f0, 0x72f3cc, 0x731a65, 0x8a6595, 0x8ae57c)",
+   "uses": 24
+  },
+  {
+   "old": "0x3023028",
+   "new": "0x3023028",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x13588d, 0x18f4fd, 0x1ab89f, 0x1e671b, 0x22233f, 0x25651e)",
+   "uses": 2
+  },
+  {
+   "old": "0x302303c",
+   "new": "0x302303c",
+   "section": ".data",
+   "state": "proven",
+   "how": "6 instructions that address it (0x3c6e40, 0x3ca725, 0x546c3b, 0x54a257, 0x54f287, 0x5564c2)",
+   "uses": 2
+  }
+ ],
+ "problems": [
+  "witness goose_bridge_combat/src/code_warmup_sites.lua 0x14614a4: ambiguous (6 matches in .text)",
+  "witness goose_bridge_combat/src/code_warmup_sites.lua 0x146b426: ambiguous (60 matches in .text)",
+  "witness goose_bridge_combat/src/code_warmup_sites.lua 0x14724a6: ambiguous (100 matches in .text)"
+ ],
+ "unclassified": [
+  {
+   "value": "0x100000",
+   "uses": [
+    "goose_bridge_combat/src/ship_return.lua",
+    "dll/native/weapon_menu.cpp",
+    "dll/native/weapon_menu.cpp",
+    "dll/native/weapon_menu.cpp"
+   ]
+  },
+  {
+   "value": "0x100011",
+   "uses": [
+    "dll/tests/native_weapon_menu_tests.cpp",
+    "tests-ported/tests/native_weapon_menu_tests.cpp"
+   ]
+  },
+  {
+   "value": "0x101053",
+   "uses": [
+    "dll/tests/native_weapon_menu_tests.cpp",
+    "tests-ported/tests/native_weapon_menu_tests.cpp"
+   ]
+  },
+  {
+   "value": "0x1f7470",
+   "uses": [
+    "goose_bridge_combat/src/runtime.lua",
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x1f7660",
+   "uses": [
+    "goose_bridge_combat/src/runtime.lua",
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x200000",
+   "uses": [
+    "tests-ported/tests/bridge_exit_state_fixture.lua",
+    "tests-ported/tests/clip_lease_fixture.lua",
+    "tests-ported/tests/pose_layers_stance_fixture.lua",
+    "tests-ported/tests/runtime_registry_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x2301e8",
+   "uses": [
+    "goose_bridge_combat/src/animation_clips.lua",
+    "tests-ported/tests/clip_lease_fixture.lua",
+    "tests-ported/tests/clip_lease_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x25a090",
+   "uses": [
+    "dll/native/weapon_menu.cpp",
+    "dll/native/weapon_menu.cpp"
+   ]
+  },
+  {
+   "value": "0x29b95c",
+   "uses": [
+    "dll/native/weapon_menu.cpp",
+    "dll/tests/native_weapon_menu_tests.cpp",
+    "tests-ported/tests/native_weapon_menu_tests.cpp"
+   ]
+  },
+  {
+   "value": "0x29b96c",
+   "uses": [
+    "goose_bridge_combat/src/ship_return.lua",
+    "goose_bridge_combat/src/ship_visibility.lua",
+    "dll/native/weapon_menu.cpp",
+    "dll/native/weapon_menu.cpp"
+   ]
+  },
+  {
+   "value": "0x29b978",
+   "uses": [
+    "dll/native/weapon_menu.cpp",
+    "dll/native/weapon_menu.cpp",
+    "dll/native/weapon_menu.cpp",
+    "dll/native/weapon_menu.cpp"
+   ]
+  },
+  {
+   "value": "0x29b9d0",
+   "uses": [
+    "goose_bridge_combat/src/ship_return.lua",
+    "goose_bridge_combat/src/ship_return.lua",
+    "goose_bridge_combat/src/ship_return.lua",
+    "dll/native/weapon_menu.cpp"
+   ]
+  },
+  {
+   "value": "0x2a74a8",
+   "uses": [
+    "goose_bridge_combat/src/ship_return.lua",
+    "dll/native/weapon_menu.cpp",
+    "tests-ported/compat/lll-0.1.14/tests/ship_return_fixture.lua",
+    "tests-ported/compat/lll-0.1.14/tests/ship_return_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x2b6b88",
+   "uses": [
+    "goose_bridge_combat/src/ship_return.lua",
+    "dll/native/weapon_menu.cpp",
+    "tests-ported/compat/lll-0.1.14/tests/ship_return_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x2f0840",
+   "uses": [
+    "goose_bridge_combat/src/ui_package_lease.lua",
+    "goose_bridge_combat/src/ui_package_recovery.lua",
+    "tests-ported/compat/lll-0.1.14/tests/ui_package_fixture.lua",
+    "tests-ported/compat/lll-0.1.14/tests/ui_package_recovery_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x2f0aa0",
+   "uses": [
+    "goose_bridge_combat/src/ui_package_lease.lua",
+    "tests-ported/compat/lll-0.1.14/tests/ui_package_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x2f0ec0",
+   "uses": [
+    "goose_bridge_combat/src/ui_package_lease.lua",
+    "tests-ported/compat/lll-0.1.14/tests/ui_package_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x300000",
+   "uses": [
+    "tests-ported/tests/runtime_registry_fixture.lua",
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x311b80",
+   "uses": [
+    "dll/native/weapon_menu.cpp"
+   ]
+  },
+  {
+   "value": "0x313600",
+   "uses": [
+    "goose_bridge_combat/src/ui_atlas_readiness.lua",
+    "tests-ported/compat/lll-0.1.14/tests/ui_atlas_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x320dd1",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/ui_package_fixture.lua",
+    "tests-ported/compat/lll-0.1.14/tests/ui_package_recovery_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x3fffff",
+   "uses": [
+    "dll/native/weapon_menu.cpp",
+    "dll/native/weapon_menu.cpp",
+    "dll/native/weapon_menu.cpp",
+    "dll/native/weapon_menu.cpp"
+   ]
+  },
+  {
+   "value": "0x400000",
+   "uses": [
+    "goose_bridge_combat/src/runtime.lua",
+    "goose_bridge_combat/src/runtime.lua",
+    "goose_bridge_combat/src/ship_return.lua",
+    "goose_bridge_combat/src/ship_return.lua"
+   ]
+  },
+  {
+   "value": "0x40000e",
+   "uses": [
+    "dll/tests/native_weapon_menu_tests.cpp",
+    "tests-ported/tests/native_weapon_menu_tests.cpp",
+    "tests-ported/compat/lll-0.1.14/tests/ship_return_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x43a060",
+   "uses": [
+    "goose_bridge_combat/src/ship_return.lua",
+    "dll/native/weapon_menu.cpp",
+    "tests-ported/compat/lll-0.1.14/tests/ship_return_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x46d908",
+   "uses": [
+    "tests-ported/tests/ship_visibility_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x4beb18",
+   "uses": [
+    "goose_bridge_combat/src/ship_return.lua",
+    "dll/native/weapon_menu.cpp",
+    "tests-ported/compat/lll-0.1.14/tests/ship_return_fixture.lua",
+    "tests-ported/compat/lll-0.1.14/tests/ship_return_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x4beb28",
+   "uses": [
+    "goose_bridge_combat/src/ship_return.lua",
+    "goose_bridge_combat/src/ship_visibility.lua",
+    "dll/native/weapon_menu.cpp",
+    "dll/native/weapon_menu.cpp"
+   ]
+  },
+  {
+   "value": "0x500000",
+   "uses": [
+    "tests-ported/tests/native_weapon_menu_tests.cpp",
+    "tests-ported/tests/native_weapon_menu_tests.cpp",
+    "tests-ported/tests/ship_visibility_fixture.lua",
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x522000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x53d8b0",
+   "uses": [
+    "goose_bridge_combat/src/backend.lua",
+    "goose_bridge_combat/src/ship_return.lua",
+    "dll/native/weapon_menu.cpp",
+    "dll/native/weapon_menu.cpp"
+   ]
+  },
+  {
+   "value": "0x53d900",
+   "uses": [
+    "dll/tests/native_weapon_menu_tests.cpp",
+    "tests-ported/tests/native_weapon_menu_tests.cpp"
+   ]
+  },
+  {
+   "value": "0x543000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x547a30",
+   "uses": [
+    "goose_bridge_combat/src/animation_pose.lua",
+    "goose_bridge_combat/src/backend.lua",
+    "tests-ported/tests/pose_layers_stance_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x5482b0",
+   "uses": [
+    "goose_bridge_combat/src/ship_return.lua",
+    "goose_bridge_combat/src/ship_visibility.lua",
+    "dll/native/weapon_menu.cpp",
+    "tests-ported/tests/ship_visibility_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x550000",
+   "uses": [
+    "dll/tests/native_weapon_menu_tests.cpp",
+    "tests-ported/tests/native_weapon_menu_tests.cpp"
+   ]
+  },
+  {
+   "value": "0x560000",
+   "uses": [
+    "dll/tests/native_weapon_menu_tests.cpp",
+    "dll/tests/native_weapon_menu_tests.cpp"
+   ]
+  },
+  {
+   "value": "0x567250",
+   "uses": [
+    "goose_bridge_combat/src/animation_idle.lua",
+    "goose_bridge_combat/src/animation_idle.lua",
+    "goose_bridge_combat/src/animation_pose.lua",
+    "goose_bridge_combat/src/animation_pose.lua"
+   ]
+  },
+  {
+   "value": "0x5a0000",
+   "uses": [
+    "tests-ported/tests/animation_io_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x600000",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x634510",
+   "uses": [
+    "goose_bridge_combat/src/fx_resource_readiness.lua",
+    "goose_bridge_combat/src/support_weapons.lua",
+    "goose_bridge_combat/src/ui_atlas_readiness.lua",
+    "goose_bridge_combat/src/ui_material_readiness.lua"
+   ]
+  },
+  {
+   "value": "0x634640",
+   "uses": [
+    "goose_bridge_combat/src/fx_resource_readiness.lua",
+    "goose_bridge_combat/src/support_weapons.lua",
+    "goose_bridge_combat/src/ui_material_readiness.lua",
+    "tests-ported/compat/lll-0.1.14/tests/ammo_assets_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x635890",
+   "uses": [
+    "goose_bridge_combat/src/animation_clips.lua",
+    "tests-ported/tests/clip_lease_fixture.lua",
+    "tests-ported/tests/clip_lease_fixture.lua",
+    "tests-ported/tests/clip_lease_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x636e40",
+   "uses": [
+    "goose_bridge_combat/src/animation_clips.lua",
+    "tests-ported/tests/clip_lease_fixture.lua",
+    "tests-ported/tests/clip_lease_fixture.lua",
+    "tests-ported/tests/clip_lease_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x637ae0",
+   "uses": [
+    "goose_bridge_combat/src/animation_clips.lua",
+    "tests-ported/tests/clip_lease_fixture.lua",
+    "tests-ported/tests/clip_lease_fixture.lua",
+    "tests-ported/tests/clip_lease_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x637fe3",
+   "uses": [
+    "goose_bridge_combat/src/equipment_hold.lua"
+   ]
+  },
+  {
+   "value": "0x63abd0",
+   "uses": [
+    "goose_bridge_combat/src/animation_clips.lua",
+    "tests-ported/tests/clip_lease_fixture.lua",
+    "tests-ported/tests/clip_lease_fixture.lua",
+    "tests-ported/tests/clip_lease_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x63b210",
+   "uses": [
+    "goose_bridge_combat/src/equipment_hold.lua"
+   ]
+  },
+  {
+   "value": "0x63e660",
+   "uses": [
+    "goose_bridge_combat/src/equipment_hold.lua"
+   ]
+  },
+  {
+   "value": "0x641620",
+   "uses": [
+    "goose_bridge_combat/src/equipment_hold.lua"
+   ]
+  },
+  {
+   "value": "0x700000",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x78f000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x7ce000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x800000",
+   "uses": [
+    "dll/native/weapon_menu.cpp",
+    "dll/tests/native_weapon_menu_tests.cpp",
+    "dll/tests/native_weapon_menu_tests.cpp",
+    "dll/tests/native_weapon_menu_tests.cpp"
+   ]
+  },
+  {
+   "value": "0x80000f",
+   "uses": [
+    "dll/tests/native_weapon_menu_tests.cpp",
+    "tests-ported/tests/native_weapon_menu_tests.cpp",
+    "tests-ported/compat/lll-0.1.14/tests/ship_return_fixture.lua",
+    "tests-ported/compat/lll-0.1.14/tests/ship_return_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x800123",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x87f000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x884000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x900000",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x913000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x9c0000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup.lua"
+   ]
+  },
+  {
+   "value": "0x9d4000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0xa00000",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xa0f000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0xa11000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0xa12000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0xa13000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0xa2b000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0xac3000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0xb00000",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xb14000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0xb27000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0xc00000",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xd00000",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xe00000",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xe10000",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua",
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua",
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua",
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xe20000",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua",
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xe20008",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xe30000",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xe30004",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xe30034",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xe40000",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua",
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xe50000",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua",
+    "tests-ported/compat/lll-0.1.14/tests/cleanup_native_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xf12e30",
+   "uses": [
+    "goose_bridge_combat/src/animation_blend.lua",
+    "goose_bridge_combat/src/animation_blend.lua",
+    "goose_bridge_combat/src/animation_blend.lua"
+   ]
+  },
+  {
+   "value": "0xf2b000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0xf2e000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0xf40000",
+   "uses": [
+    "tests-ported/tests/native_weapon_menu_tests.cpp"
+   ]
+  },
+  {
+   "value": "0xf78ef8",
+   "uses": [
+    "goose_bridge_combat/src/animation_io.lua"
+   ]
+  },
+  {
+   "value": "0xf795c0",
+   "uses": [
+    "goose_bridge_combat/src/support_weapons.lua",
+    "goose_bridge_combat/src/support_weapons.lua",
+    "tests-ported/compat/lll-0.1.14/tests/ammo_pickup_fixture.lua",
+    "tests-ported/compat/lll-0.1.14/tests/support_weapons_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xf797d8",
+   "uses": [
+    "goose_bridge_combat/src/backend.lua",
+    "goose_bridge_combat/src/backend.lua",
+    "tests-ported/tests/blend_pairs_fixture.lua",
+    "tests-ported/tests/blend_pairs_fixture.lua"
+   ]
+  },
+  {
+   "value": "0xf81870",
+   "uses": [
+    "goose_bridge_combat/src/animation_io.lua",
+    "goose_bridge_combat/src/animation_io.lua",
+    "goose_bridge_combat/src/animation_packages.lua",
+    "goose_bridge_combat/src/support_weapons.lua"
+   ]
+  },
+  {
+   "value": "0xf89888",
+   "uses": [
+    "goose_bridge_combat/src/animation_io.lua",
+    "goose_bridge_combat/src/animation_packages.lua",
+    "goose_bridge_combat/src/backend.lua",
+    "dll/native/weapon_menu.cpp"
+   ]
+  },
+  {
+   "value": "0xf998d8",
+   "uses": [
+    "goose_bridge_combat/src/animation_io.lua",
+    "goose_bridge_combat/src/animation_io.lua",
+    "goose_bridge_combat/src/animation_packages.lua",
+    "goose_bridge_combat/src/animation_packages.lua"
+   ]
+  },
+  {
+   "value": "0xfa0000",
+   "uses": [
+    "dll/tests/native_weapon_menu_tests.cpp"
+   ]
+  },
+  {
+   "value": "0x1000000",
+   "uses": [
+    "goose_bridge_combat/src/animation_clips.lua",
+    "goose_bridge_combat/src/animation_idle.lua",
+    "goose_bridge_combat/src/animation_idle.lua",
+    "goose_bridge_combat/src/animation_idle.lua"
+   ]
+  },
+  {
+   "value": "0x1302000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1303000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1304000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x130a000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1315000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1316000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x139c000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x139d000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1461000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1469000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x146b000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x146f000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1470000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1472000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1473000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x17e7000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x17e8000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1854000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1857000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x185b000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x185c000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1860000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1862000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1865000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1866000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1867000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x186a000",
+   "uses": [
+    "goose_bridge_combat/src/code_warmup_sites.lua"
+   ]
+  },
+  {
+   "value": "0x1a11000",
+   "uses": [
+    "tests-ported/tests/native_weapon_menu_tests.cpp"
+   ]
+  },
+  {
+   "value": "0x1ac08b8",
+   "uses": [
+    "goose_bridge_combat/src/animation_clips.lua",
+    "goose_bridge_combat/src/animation_clips.lua",
+    "goose_bridge_combat/src/animation_idle.lua",
+    "goose_bridge_combat/src/animation_idle.lua"
+   ]
+  },
+  {
+   "value": "0x1ac08c0",
+   "uses": [
+    "goose_bridge_combat/src/animation_io.lua"
+   ]
+  },
+  {
+   "value": "0x1ac0988",
+   "uses": [
+    "goose_bridge_combat/src/ui_material_readiness.lua",
+    "goose_bridge_combat/src/ui_material_readiness.lua",
+    "tests-ported/compat/lll-0.1.14/tests/ui_material_fixture.lua"
+   ]
+  },
+  {
+   "value": "0x1ac09c8",
+   "uses": [
+    "goose_bridge_combat/src/animation_clips.lua",
+    "goose_bridge_combat/src/animation_clips.lua",
+    "goose_bridge_combat/src/equipment_hold.lua",
+    "goose_bridge_combat/src/support_weapons.lua"
+   ]
+  },
+  {
+   "value": "0x1ac09f8",
+   "uses": [
+    "goose_bridge_combat/src/fx_resource_readiness.lua",
+    "goose_bridge_combat/src/fx_resource_readiness.lua",
+    "goose_bridge_combat/src/support_weapons.lua",
+    "goose_bridge_combat/src/support_weapons.lua"
+   ]
+  },
+  {
+   "value": "0x1ad0000",
+   "uses": [
+    "dll/tests/native_weapon_menu_tests.cpp"
+   ]
+  },
+  {
+   "value": "0x2000000",
+   "uses": [
+    "tests-ported/compat/lll-0.1.14/tests/ui_material_fixture.lua"
+   ]
+  }
+ ]
+}
